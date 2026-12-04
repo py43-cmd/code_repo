@@ -1,0 +1,9 @@
+{
+  "name": "code-repo-oa-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repository-based debugging, code comprehension, and DSA practice",
+  "scripts": {
+    "test": "node --test"
+  }
+}
